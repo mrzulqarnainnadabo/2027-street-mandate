@@ -95,6 +95,27 @@ export default function CivicLearningPage() {
               <p>Separate an announcement from implementation, a published report from independent verification, and a national estimate from a local fact. Ask: who published it, when, for which place and using what method?</p>
               <Link className="mt-3 inline-flex text-xs font-bold text-forest-800 underline underline-offset-4" href="/methodology">How Civic Mandate reviews public records ↗</Link>
             </LearningCard>
+
+            <LearningCard number="07" title="Know public institutions" subtitle="Who has authority to act?" id="institutions">
+              <p>Public responsibilities are distributed across constitutional institutions and different levels of government. The National Assembly and State Houses of Assembly make laws within their powers; executive ministries and agencies administer public programmes; local government councils have constitutionally assigned and state-law-defined functions; courts interpret and apply the law.</p>
+              <p className="mt-2">A concern may involve more than one institution. Confirm the subject, location and legal responsibility before deciding where to direct a request.</p>
+              <a className="mt-3 inline-flex text-xs font-bold text-forest-800 underline underline-offset-4" href={SOURCES[1].href} target="_blank" rel="noreferrer">Check constitutional powers and schedules ↗</a>
+            </LearningCard>
+
+            <LearningCard number="08" title="Build community solutions" subtitle="From shared concern to collective action" id="community-development">
+              <p>Community development starts with a clearly described need and the people affected. Listen across the community, identify the location, gather safe and relevant evidence, agree priorities openly, identify possible partners and responsible institutions, then follow progress against public commitments.</p>
+              <p className="mt-2">A community report is a starting point for inquiry, not proof that every resident shares the same view. Protect personal information and avoid publishing allegations as established facts.</p>
+              <Link className="mt-3 inline-flex text-xs font-bold text-forest-800 underline underline-offset-4" href="/methodology">Read the publication and evidence standards ↗</Link>
+            </LearningCard>
+
+            <LearningCard number="09" title="Engage institutions responsibly" subtitle="Clear requests · traceable follow-up" id="institutional-engagement">
+              <p>Describe the issue, state what action or information you are requesting, identify the institution you believe is responsible and attach relevant public evidence. Use the institution's official submission or complaint channel. For records held by public institutions, the Freedom of Information Act may provide a lawful request route.</p>
+              <p className="mt-2">Keep copies and reference numbers, note dates, and record any response accurately. Civic Mandate submissions are human-reviewed; only records marked Published are public. Publication does not mean an institution has received, accepted or resolved a demand.</p>
+              <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-xs font-bold">
+                <a className="text-forest-800 underline underline-offset-4" href={SOURCES[2].href} target="_blank" rel="noreferrer">Freedom of Information guidance ↗</a>
+                <Link className="text-forest-800 underline underline-offset-4" href="/methodology">How published records work ↗</Link>
+              </div>
+            </LearningCard>
           </div>
 
           <section className="mt-10" aria-labelledby="pathway-heading">
