@@ -31,7 +31,7 @@ The **Nigeria Development & Evidence Observatory (NDEO)** is the shared evidence
 
 This is **not** a poll, ranking, endorsement, candidate comparison or campaign tool.
 
-**Pilot framing:** Published rows are a reviewed public record — not a survey of all Nigerians. Publication is not independent verification, proof of the underlying allegation, or evidence that an institution has acted. See [docs/PILOT-STANDARD.md](docs/PILOT-STANDARD.md) and [the public methodology](/methodology).
+**Pilot framing:** Published rows are a reviewed public record — not a survey of all Nigerians. Publication is not independent verification, proof of the underlying allegation, or evidence that an institution has acted. See [docs/PILOT-STANDARD.md](docs/PILOT-STANDARD.md) and [the public methodology](https://2027-street-mandate.vercel.app/methodology).
 
 ## Lifecycle (operators)
 
