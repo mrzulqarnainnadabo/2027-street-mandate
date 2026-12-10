@@ -23,6 +23,13 @@ ok(learning.includes("not legal advice"), "civic learning includes legal-informa
 ok(learning.includes("nigeriareposit.nln.gov.ng"), "Constitution is linked to National Library repository");
 ok(learning.includes("justice.gov.ng/freedom-of-information-portal"), "FOI source is linked to Ministry of Justice");
 ok(learning.includes("inecnigeria.org/voters/education"), "voter education is linked to INEC");
+const about = read("app/about/page.tsx");
+ok(about.includes("ISEYC_WORDMARK_SRC"), "about page uses the full official ISEYC wordmark");
+ok(about.includes("civic learning and community participation platform"), "about page explains the expanded Civic Mandate purpose");
+ok(about.includes("Nigeria Development &amp; Evidence Observatory"), "about page explains the shared national evidence infrastructure");
+const methodology = read("app/methodology/page.tsx");
+ok(methodology.includes("Civic learning and public participation"), "methodology covers civic learning and participation");
+ok(methodology.includes("not legal advice"), "methodology states the civic education boundary");
 const home = read("app/page.tsx");
 ok(home.includes("CivicLearningPreview"), "home imports the civic learning preview");
 ok(home.indexOf("<CivicLearningPreview") < home.indexOf("<DutyCards"), "civic learning precedes demand submission");
