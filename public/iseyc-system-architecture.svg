@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
-<title id="title">ISEYC civic intelligence system architecture</title>
+<title id="title">ISEYC national public-interest intelligence architecture</title>
 <desc id="desc">Citizen learning and community reporting flow through Civic Mandate, national evidence through the Observatory, interpretation through Civic Brain, and institutionally reviewed work through four ISEYC departments.</desc>
 <defs>
  <linearGradient id="forest" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071F18"/><stop offset="1" stop-color="#123B2F"/></linearGradient>
@@ -14,8 +14,8 @@
 <text x="222" y="128" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1">INITIATIVE FOR SUSTAINABLE EVOLUTION</text>
 <text x="222" y="151" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1">FOR YOUTH AND COMMUNITY</text>
 <text x="222" y="183" fill="#DCCB9B" font-family="Georgia,serif" font-size="18" font-style="italic">Empowering Youth, Shaping Communities</text>
-<text x="1515" y="82" fill="#FFFFFF" font-family="Georgia,serif" font-size="31" text-anchor="end">A national civic</text>
-<text x="1515" y="122" fill="#FFFFFF" font-family="Georgia,serif" font-size="31" text-anchor="end">intelligence system</text>
+<text x="1515" y="82" fill="#FFFFFF" font-family="Georgia,serif" font-size="31" text-anchor="end">A national development</text>
+<text x="1515" y="122" fill="#FFFFFF" font-family="Georgia,serif" font-size="31" text-anchor="end">&amp; evidence system</text>
 <text x="1515" y="166" fill="#DCCB9B" font-family="Arial,sans-serif" font-size="13" text-anchor="end" letter-spacing="2">UNDERSTAND · INTERPRET · ACT · LEARN</text>
 <text x="80" y="275" fill="#0B2D22" font-family="Georgia,serif" font-size="34" font-weight="700">One connected journey — from citizen understanding to institutional learning.</text>
 <text x="80" y="311" fill="#4E5D54" font-family="Arial,sans-serif" font-size="17">The products have different jobs. Their value comes from disciplined connections, not duplicated dashboards.</text>
@@ -39,8 +39,8 @@
   <rect x="110" y="604" width="270" height="31" rx="8" fill="#F7F6F0"/><text x="126" y="625">Ask · Track reviewed public records</text>
  </g>
  <text x="475" y="421" fill="#194B3B" font-size="13" font-weight="700" letter-spacing="2">02 · EVIDENCE FOUNDATION</text>
- <text x="475" y="466" fill="#0B2D22" font-family="Georgia,serif" font-size="26" font-weight="700">Civic Intelligence</text>
- <text x="475" y="497" fill="#0B2D22" font-family="Georgia,serif" font-size="26" font-weight="700">Observatory</text>
+ <text x="475" y="466" fill="#0B2D22" font-family="Georgia,serif" font-size="22" font-weight="700">Nigeria Development &amp;</text>
+ <text x="475" y="497" fill="#0B2D22" font-family="Georgia,serif" font-size="24" font-weight="700">Evidence Observatory</text>
  <g fill="#4E5D54" font-size="14">
   <text x="475" y="543">Official sources &amp; data registry</text>
   <text x="475" y="575">National indicators &amp; snapshots</text>
