@@ -1,11 +1,11 @@
 import Link from "next/link";
-import { ISEYC_SEAL_SRC, ISEYC_WEB, ISEYC_EMAIL } from "@/lib/brand";
+import { ISEYC_WORDMARK_SRC, ISEYC_WEB, ISEYC_EMAIL, CIVIC_BRAIN_URL, CIVIC_OBSERVATORY_URL } from "@/lib/brand";
 import { PUBLISHED_DEMAND_LABEL } from "@/lib/record-classes";
 
 export const metadata = {
-  title: "About & Non-Partisan Charter | Civic Mandate Nigeria",
+  title: "About Civic Mandate Nigeria | ISEYC",
   description:
-    "Civic Mandate Nigeria is a non-partisan platform for citizen demands on public office — not candidate rankings.",
+    "A non-partisan civic learning and community participation platform helping Nigerians understand citizenship, public institutions and community priorities.",
 };
 
 export default function AboutPage() {
@@ -13,19 +13,19 @@ export default function AboutPage() {
     <div className="mx-auto min-h-screen max-w-2xl px-4 py-10">
       <div className="mb-8 flex justify-center">
         <img
-          src={ISEYC_SEAL_SRC}
-          alt="ISEYC"
-          width={80}
-          height={80}
-          className="h-20 w-20 rounded-full bg-white object-contain ring-1 ring-forest-500/20"
+          src={ISEYC_WORDMARK_SRC}
+          alt="ISEYC — Initiative for Sustainable Evolution for Youth and Community"
+          width={240}
+          height={64}
+          className="h-auto w-full max-w-[240px] object-contain"
         />
       </div>
       <h1 className="text-center font-display text-2xl font-bold text-forest-900">
-        Non-Partisan Charter
+        About Civic Mandate Nigeria
       </h1>
       <p className="mt-2 text-center text-sm text-forest-600">Civic Mandate Nigeria</p>
       <p className="mt-3 text-center text-xs font-medium text-gold-600">
-        Don’t tell them who you’ll vote for. Tell them what they must deliver.
+        Understand your rights. Know your responsibilities. Participate in your community.
       </p>
 
       <div className="paper-card mt-8 space-y-4 rounded-2xl p-5 text-sm leading-relaxed text-forest-800">
@@ -37,9 +37,24 @@ export default function AboutPage() {
 
         <h2 className="pt-1 font-display text-base font-bold text-forest-900">What this is</h2>
         <p>
-          A place to state one concrete demand of public office, name the duty and (where you can)
-          the office responsible, and locate it in your state. After review, accepted mandates
-          become a public Civic Pulse — a memory of what citizens asked for.
+          Civic Mandate Nigeria is a non-partisan civic learning and community participation platform.
+          It helps people understand citizenship, rights and responsibilities, how federal, state and
+          local institutions work, and how to participate constructively in public life. Citizens can
+          also document a concrete community priority, identify a relevant public duty and locate it
+          geographically. After human review, accepted demands may become published Civic Mandate records.
+        </p>
+
+        <h2 className="pt-1 font-display text-base font-bold text-forest-900">How it connects to ISEYC's national infrastructure</h2>
+        <p>
+          The Nigeria Development &amp; Evidence Observatory is the shared evidence and geographic
+          intelligence infrastructure for all ISEYC departments. Civic Brain helps explain public
+          issues using authorized evidence. Civic Mandate owns civic learning, participation and
+          human-reviewed published community demands. These products are connected, but they do not
+          share the same publication rules or data responsibilities.
+        </p>
+        <p className="flex flex-wrap gap-3">
+          <a className="underline" href={CIVIC_OBSERVATORY_URL} target="_blank" rel="noreferrer">Explore the Observatory</a>
+          <a className="underline" href={CIVIC_BRAIN_URL} target="_blank" rel="noreferrer">Ask Civic Brain</a>
         </p>
 
         <h2 className="pt-1 font-display text-base font-bold text-forest-900">What this is not</h2>
