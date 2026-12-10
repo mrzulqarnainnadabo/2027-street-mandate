@@ -5,7 +5,8 @@
 :root {
   color-scheme: light;
   --forest-950: #071f18;
-  --forest: #0b2d22;
+  --forest: #123b2f;
+  --forest-900: #0b2d22;
   --forest-800: #123b2f;
   --forest-700: #194b3b;
   --forest-100: #e8f0ea;
@@ -14,6 +15,7 @@
   --gold: #a7833f;
   --gold-text: #80621f;
   --cream: #faf9f5;
+  --white: #ffffff;
   --line: #e4e6df;
   --health: #287a70;
   --health-soft: #e5f1ee;
