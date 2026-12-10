@@ -40,6 +40,11 @@ const header = read("components/Header.tsx");
 for (const href of ['"/learn"', '"/explore"', '"/#mandate-form"', '"/report"', '"/methodology"']) {
   ok(header.includes(href), "primary navigation includes " + href);
 }
+ok(header.includes('CIVIC_OBSERVATORY_URL + "/departments/"'), "department links use NDEO BrowserRouter paths");
+ok(!header.includes('CIVIC_OBSERVATORY_URL + "#/departments/"'), "obsolete hash-based Observatory links are absent");
+const footer = read("components/Footer.tsx");
+ok(footer.includes('CIVIC_OBSERVATORY_URL + "/departments/"'), "footer department links use NDEO BrowserRouter paths");
+ok(footer.includes("NDEO evidence methodology"), "footer links to the NDEO evidence methodology");
 const explore = read("app/explore/page.tsx");
 for (const href of ['"/states"', '"/blueprints"', '"/profiles"', '"/intelligence"', '"/brief"', '"/tracked"']) {
   ok(explore.includes(href), "Explore hub preserves " + href);
