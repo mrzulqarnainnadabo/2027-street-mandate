@@ -114,7 +114,7 @@ export default function Header() {
           <span className="mx-1 hidden h-5 shrink-0 border-l border-forest-500/15 sm:block" />
           {DEPARTMENTS.map(([label, id]) => (
             <a key={id} className="hidden shrink-0 rounded px-2 py-1.5 text-forest-600 hover:bg-forest-50 sm:inline-flex"
-              href={CIVIC_OBSERVATORY_URL + "#/departments/" + id} target="_blank" rel="noopener noreferrer">{label}</a>
+              href={CIVIC_OBSERVATORY_URL + "/departments/" + id} target="_blank" rel="noopener noreferrer">{label}</a>
           ))}
         </div>
       </nav>
