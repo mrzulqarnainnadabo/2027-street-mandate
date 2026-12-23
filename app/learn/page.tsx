@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { CIVIC_BRAIN_URL, CIVIC_OBSERVATORY_URL, ISEYC_SEAL_SRC } from "@/lib/brand";
+import { CIVIC_BRAIN_URL, NDEO_URL, ISEYC_SEAL_SRC } from "@/lib/brand";
 
 export const metadata: Metadata = {
   title: "Civic Learning | Civic Mandate Nigeria",
