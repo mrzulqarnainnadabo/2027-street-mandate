@@ -34,7 +34,7 @@ ok(brand.includes("Civic Mandate Nigeria"), "PRODUCT_NAME includes Civic Mandate
 ok(brand.includes("PRODUCT_NAME_LEGACY"), "legacy product name retained");
 const designSystem = read("docs/DESIGN-SYSTEM.md").toLowerCase();
 const palette = (read("app/globals.css") + read("tailwind.config.js")).toLowerCase();
-ok(designSystem.includes("empowering youth, shaping communities"), "design system uses the approved institutional tagline");
+ok(designSystem.includes("empowering youth. shaping future."), "design system uses the approved institutional tagline");
 for (const color of ["#071f18", "#0b2d22", "#123b2f", "#194b3b", "#e8f0ea", "#faf9f5", "#a7833f", "#80621f", "#202923", "#4e5d54", "#e4e6df"]) {
   ok(designSystem.includes(color), `design system includes canonical palette token ${color}`);
   ok(palette.includes(color), `Civic Mandate theme includes canonical palette token ${color}`);
@@ -73,7 +73,7 @@ for (const department of ["education", "health", "software-technology", "civic"]
   ok(header.includes(department), `header links ${department} department workspace`);
 }
 const footer = read("components/Footer.tsx");
-ok(footer.includes("CIVIC_BRAIN_URL") && footer.includes("CIVIC_OBSERVATORY_URL"), "footer links both ISEYC intelligence products");
+ok(footer.includes("CIVIC_BRAIN_URL") && footer.includes("NDEO_URL"), "footer links both ISEYC intelligence products");
 ok(footer.includes("ISEYC_WORDMARK_SRC"), "footer displays the full approved ISEYC wordmark");
 ok(footer.includes("Nigeria Development &amp; Evidence Observatory"), "footer uses the NDEO product name");
 ok(footer.includes("ISEYC_TAGLINE") && brand.includes("ISEYC_TAGLINE = \"Empowering Youth. Shaping Future.\""), "footer uses the canonical institutional tagline");
