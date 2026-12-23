@@ -53,7 +53,7 @@ export default function AboutPage() {
           share the same publication rules or data responsibilities.
         </p>
         <p className="flex flex-wrap gap-3">
-          <a className="underline" href={CIVIC_OBSERVATORY_URL} target="_blank" rel="noreferrer">Explore the Observatory</a>
+          <a className="underline" href={NDEO_URL} target="_blank" rel="noreferrer">Explore the Observatory</a>
           <a className="underline" href={CIVIC_BRAIN_URL} target="_blank" rel="noreferrer">Ask Civic Brain</a>
         </p>
 
