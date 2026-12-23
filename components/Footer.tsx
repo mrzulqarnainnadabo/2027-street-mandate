@@ -18,7 +18,7 @@ export default function Footer() {
               className="h-12 w-12 rounded-full border border-cream/20 bg-white p-0.5 object-contain" />
             <div>
               <p className="font-display text-sm font-bold text-cream">{PRODUCT_NAME}</p>
-              <p className="text-[10px] text-cream/75">Empowering Youth, Shaping Communities</p>
+              <p className="text-[10px] text-cream/75">Empowering Youth. Shaping Future.</p>
               <p className="text-[10px] uppercase tracking-[0.14em] text-gold-400">ISEYC · Non-partisan</p>
             </div>
           </div>
