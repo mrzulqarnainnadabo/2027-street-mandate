@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CIVIC_BRAIN_URL, NDEO_URL, ISEYC_SEAL_SRC, ISEYC_EMAIL, ISEYC_WEB, PRODUCT_NAME } from "@/lib/brand";
+import { CIVIC_BRAIN_URL, NDEO_URL, ISEYC_WORDMARK_SRC, ISEYC_TAGLINE, ISEYC_EMAIL, ISEYC_WEB, PRODUCT_NAME } from "@/lib/brand";
 
 const DEPARTMENTS = [
   ["Education & Capacity Building", "education"],
@@ -14,11 +14,11 @@ export default function Footer() {
       <div className="mx-auto max-w-3xl px-4 py-10">
         <div className="flex flex-col items-start gap-6 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:gap-3">
-            <img src={ISEYC_SEAL_SRC} alt="Official ISEYC seal" width={48} height={48}
-              className="h-12 w-12 rounded-full border border-cream/20 bg-white p-0.5 object-contain" />
+            <img src={ISEYC_WORDMARK_SRC} alt="Initiative for Sustainable Evolution for Youth and Community — official ISEYC wordmark" width={220} height={46}
+              style={{ width: 220, height: 46, maxWidth: "min(56vw, 220px)", objectFit: "contain" }} />
             <div>
               <p className="font-display text-sm font-bold text-cream">{PRODUCT_NAME}</p>
-              <p className="text-[10px] text-cream/75">Empowering Youth. Shaping Future.</p>
+              <p className="text-[10px] text-cream/75">{ISEYC_TAGLINE}</p>
               <p className="text-[10px] uppercase tracking-[0.14em] text-gold-400">ISEYC · Non-partisan</p>
             </div>
           </div>
@@ -33,7 +33,7 @@ export default function Footer() {
           <nav className="mt-2 flex flex-wrap gap-x-4 gap-y-2 text-[12px] font-medium" aria-label="ISEYC products">
             <span className="text-cream">Civic Mandate Nigeria</span>
             <a href={CIVIC_BRAIN_URL} target="_blank" rel="noopener noreferrer" className="text-gold-400 underline-offset-2 hover:underline">Civic Brain</a>
-            <a href={NDEO_URL} target="_blank" rel="noopener noreferrer" className="text-gold-400 underline-offset-2 hover:underline">NDEO</a>
+            <a aria-label="Nigeria Development &amp; Evidence Observatory (NDEO)" href={NDEO_URL} target="_blank" rel="noopener noreferrer" className="text-gold-400 underline-offset-2 hover:underline">Nigeria Development &amp; Evidence Observatory (NDEO)</a>
           </nav>
         </div>
 
