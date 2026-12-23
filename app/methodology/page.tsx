@@ -26,9 +26,19 @@ export default function MethodologyPage() {
           <section className="border-b border-forest-500/10 pb-5">
             <h2 className="font-display text-base font-bold text-forest-900">What we publish</h2>
             <p className="mt-2">
-              <strong>Published citizen demands</strong> ({PUBLISHED_DEMAND_LABEL}) after human
-              review. Over time: source-backed <strong>Blueprints</strong> and{" "}
-              <strong>Profiles</strong> under the same non-partisan rules.
+              Civic learning resources and public-participation guidance, alongside human-reviewed
+              published community demands ({PUBLISHED_DEMAND_LABEL}). Source-linked <strong>Blueprints</strong>
+              and <strong>Profiles</strong> may be published where their evidence and review requirements are met.
+            </p>
+          </section>
+
+          <section className="border-b border-forest-500/10 pb-5">
+            <h2 className="font-display text-base font-bold text-forest-900">Civic learning and public participation</h2>
+            <p className="mt-2">
+              Learning resources explain citizenship, constitutional rights and duties, public
+              institutions, government responsibilities, public information access and constructive
+              participation. Educational material should identify its authoritative source and date.
+              It is general civic information, not legal advice or a substitute for an official decision.
             </p>
           </section>
 
