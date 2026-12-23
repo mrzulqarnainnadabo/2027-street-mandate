@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ISEYC_WORDMARK_SRC, ISEYC_WEB, ISEYC_EMAIL, CIVIC_BRAIN_URL, CIVIC_OBSERVATORY_URL } from "@/lib/brand";
+import { ISEYC_WORDMARK_SRC, ISEYC_WEB, ISEYC_EMAIL, CIVIC_BRAIN_URL, NDEO_URL } from "@/lib/brand";
 import { PUBLISHED_DEMAND_LABEL } from "@/lib/record-classes";
 
 export const metadata = {
