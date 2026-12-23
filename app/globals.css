@@ -5,10 +5,10 @@
 :root {
   color-scheme: light;
   --forest-950: #071f18;
-  --forest: #123b2f;
+  --forest: #071f18;
   --forest-900: #0b2d22;
   --forest-800: #123b2f;
-  --forest-700: #194b3b;
+  --forest-700: #123b2f;
   --forest-100: #e8f0ea;
   --deep: #202923;
   --muted: #4e5d54;
@@ -69,6 +69,8 @@ textarea:focus-visible {
 
 .civic-action {
   min-height: 48px;
+  background: #071f18 !important;
+  color: #ffffff !important;
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
