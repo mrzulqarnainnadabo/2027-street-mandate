@@ -34,7 +34,7 @@ ok(brand.includes("Civic Mandate Nigeria"), "PRODUCT_NAME includes Civic Mandate
 ok(brand.includes("PRODUCT_NAME_LEGACY"), "legacy product name retained");
 const designSystem = read("docs/DESIGN-SYSTEM.md").toLowerCase();
 const palette = (read("app/globals.css") + read("tailwind.config.js")).toLowerCase();
-ok(designSystem.includes("empowering youth, shaping communities"), "design system uses the approved institutional tagline");
+ok(designSystem.includes("empowering youth. shaping future."), "design system uses the approved institutional tagline");
 for (const color of ["#071f18", "#0b2d22", "#123b2f", "#194b3b", "#e8f0ea", "#faf9f5", "#a7833f", "#80621f", "#202923", "#4e5d54", "#e4e6df"]) {
   ok(designSystem.includes(color), `design system includes canonical palette token ${color}`);
   ok(palette.includes(color), `Civic Mandate theme includes canonical palette token ${color}`);
@@ -66,22 +66,22 @@ ok(header.includes("/states"), "header links states");
 ok(header.includes("/profiles"), "header links profiles");
 ok(header.includes("/methodology") || header.includes("Method"), "header links methodology");
 ok(header.includes("CIVIC_BRAIN_URL"), "header links Civic Brain");
-ok(header.includes("CIVIC_OBSERVATORY_URL"), "header links Civic Intelligence Observatory");
+ok(header.includes("NDEO_URL"), "header links Nigeria Development & Evidence Observatory");
 ok(header.includes(">NDEO</a>"), "header labels the Observatory as NDEO");
 ok(header.includes("hidden shrink-0 rounded px-2 py-1.5 text-forest-600 hover:bg-forest-50 sm:inline-flex"), "department links stay in wide navigation on narrow screens");
 for (const department of ["education", "health", "software-technology", "civic"]) {
   ok(header.includes(department), `header links ${department} department workspace`);
 }
 const footer = read("components/Footer.tsx");
-ok(footer.includes("CIVIC_BRAIN_URL") && footer.includes("CIVIC_OBSERVATORY_URL"), "footer links both ISEYC intelligence products");
+ok(footer.includes("CIVIC_BRAIN_URL") && footer.includes("NDEO_URL"), "footer links both ISEYC intelligence products");
 ok(footer.includes("ISEYC_WORDMARK_SRC"), "footer displays the full approved ISEYC wordmark");
 ok(footer.includes("Nigeria Development &amp; Evidence Observatory"), "footer uses the NDEO product name");
-ok(footer.includes("Empowering Youth, Shaping Communities"), "footer displays the approved institutional tagline");
+ok(footer.includes("ISEYC_TAGLINE") && brand.includes("ISEYC_TAGLINE = \"Empowering Youth. Shaping Future.\""), "footer uses the canonical institutional tagline");
 for (const department of ["education", "health", "software-technology", "civic"]) {
   ok(footer.includes(department), `footer links ${department} department workspace`);
 }
 const brandUrl = read("lib/brand.ts");
-ok(brandUrl.includes("https://iseyc-civic-intelligence-observatory.vercel.app/"), "Observatory URL uses canonical project hostname");
+ok(brandUrl.includes("https://iseyc-ndeo.vercel.app/"), "NDEO URL uses canonical project hostname");
 ok(!brandUrl.includes("iseyc-civic-intelligence-observator.vercel.app"), "no misspelled Observatory hostname");
 
 const constants = read("lib/constants.ts");

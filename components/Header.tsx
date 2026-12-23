@@ -110,11 +110,11 @@ export default function Header() {
           <span className="shrink-0 uppercase tracking-wider text-forest-500">ISEYC systems</span>
           <span aria-current="page" className="shrink-0 rounded bg-forest-50 px-2.5 py-1.5 text-forest-900">Mandate</span>
           <a className="shrink-0 rounded px-2.5 py-1.5 text-forest-700 hover:bg-forest-50" href={CIVIC_BRAIN_URL} target="_blank" rel="noopener noreferrer">Brain</a>
-          <a aria-label="NDEO" className="shrink-0 rounded px-2.5 py-1.5 text-forest-700 hover:bg-forest-50" href={NDEO_URL} target="_blank" rel="noopener noreferrer">NDEO</a>
+          <a className="shrink-0 rounded px-2.5 py-1.5 text-forest-700 hover:bg-forest-50" href={NDEO_URL} target="_blank" rel="noopener noreferrer">NDEO</a>
           <span className="mx-1 hidden h-5 shrink-0 border-l border-forest-500/15 sm:block" />
           {DEPARTMENTS.map(([label, id]) => (
             <a key={id} className="hidden shrink-0 rounded px-2 py-1.5 text-forest-600 hover:bg-forest-50 sm:inline-flex"
-              href={NDEO_URL + "/#/departments/" + id} target="_blank" rel="noopener noreferrer">{label}</a>
+              href={NDEO_URL + "departments/" + id} target="_blank" rel="noopener noreferrer">{label}</a>
           ))}
         </div>
       </nav>

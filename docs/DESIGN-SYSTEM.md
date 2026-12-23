@@ -5,7 +5,7 @@ This document applies the institution-wide identity to Civic Mandate Nigeria. Th
 ## Institutional identity
 
 - Institution: Initiative for Sustainable Evolution for Youth and Community (ISEYC)
-- Primary tagline: **Empowering Youth, Shaping Communities**
+- Primary tagline: **Empowering Youth. Shaping Future.**
 - Civic intelligence line: **Understanding Public Needs. Interpreting Evidence. Strengthening Accountability.**
 - Product hierarchy: ISEYC is the institution; Civic Mandate Nigeria is the citizen entry point; the Intelligence Observatory is the evidence foundation; Civic Brain interprets published evidence; the Digital Operations Centre coordinates internal work.
 - Departments: Education & Capacity Building; Health & Well-being; Software & Technology; Civic Department.
@@ -13,7 +13,7 @@ This document applies the institution-wide identity to Civic Mandate Nigeria. Th
 
 ## Official marks
 
-Use the existing `public/iseyc-seal.svg` as the canonical compact institutional mark. Use the same supplied asset without redrawing, recolouring, cropping, distortion, replacement, or approximation. Do not create a substitute seal or generate new institutional artwork.
+Use `public/iseyc-seal.svg` as the compact institutional mark and `public/iseyc-wordmark.svg` for full ISEYC brand lockups. Use the supplied assets without redrawing, recolouring, cropping, distortion, replacement, or approximation. Do not create a substitute seal or generate new institutional artwork.
 
 ## Core palette
 
