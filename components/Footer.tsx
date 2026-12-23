@@ -41,7 +41,7 @@ export default function Footer() {
           <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-gold-400">Institutional departments</p>
           <nav className="mt-2 flex flex-wrap gap-x-4 gap-y-2 text-[12px]" aria-label="ISEYC departments">
             {DEPARTMENTS.map(([label, id]) => <a key={id}
-              href={NDEO_URL + "/departments/" + id} target="_blank" rel="noopener noreferrer"
+              href={NDEO_URL + "/#/departments/" + id} target="_blank" rel="noopener noreferrer"
               className="text-cream/80 underline-offset-2 hover:text-gold-400 hover:underline">{label}</a>)}
           </nav>
         </div>
@@ -51,7 +51,7 @@ export default function Footer() {
           <Link href="/explore" className="text-gold-400 underline-offset-2 hover:underline">Explore</Link>
           <Link href="/#mandate-form" className="text-gold-400 underline-offset-2 hover:underline">Submit a demand</Link>
           <Link href="/methodology" className="text-gold-400 underline-offset-2 hover:underline">Civic Mandate methodology</Link>
-          <a href={NDEO_URL + "/methodology"} target="_blank" rel="noopener noreferrer" className="text-gold-400 underline-offset-2 hover:underline">NDEO evidence methodology</a>
+          <a href={NDEO_URL + "/#/evidence"} target="_blank" rel="noopener noreferrer" className="text-gold-400 underline-offset-2 hover:underline">NDEO evidence methodology</a>
           <Link href="/about" className="text-gold-400 underline-offset-2 hover:underline">Non-partisan charter</Link>
           <Link href="/report" className="text-gold-400 underline-offset-2 hover:underline">Report an observation</Link>
           <a href={ISEYC_WEB} target="_blank" rel="noopener noreferrer" className="text-gold-400 underline-offset-2 hover:underline">ISEYC website</a>
