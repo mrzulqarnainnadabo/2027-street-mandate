@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CIVIC_BRAIN_URL, CIVIC_OBSERVATORY_URL, ISEYC_WORDMARK_SRC, ISEYC_EMAIL, ISEYC_WEB, PRODUCT_NAME } from "@/lib/brand";
+import { CIVIC_BRAIN_URL, NDEO_URL, ISEYC_SEAL_SRC, ISEYC_EMAIL, ISEYC_WEB, PRODUCT_NAME } from "@/lib/brand";
 
 const DEPARTMENTS = [
   ["Education & Capacity Building", "education"],
@@ -14,11 +14,11 @@ export default function Footer() {
       <div className="mx-auto max-w-3xl px-4 py-10">
         <div className="flex flex-col items-start gap-6 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:gap-3">
-            <img src={ISEYC_WORDMARK_SRC} alt="ISEYC — Initiative for Sustainable Evolution for Youth and Community" width={180} height={38}
-              className="h-auto w-[154px] object-contain sm:w-[180px]" />
+            <img src={ISEYC_SEAL_SRC} alt="Official ISEYC seal" width={48} height={48}
+              className="h-12 w-12 rounded-full border border-cream/20 bg-white p-0.5 object-contain" />
             <div>
               <p className="font-display text-sm font-bold text-cream">{PRODUCT_NAME}</p>
-              <p className="text-[10px] text-cream/75">Empowering Youth, Shaping Communities</p>
+              <p className="text-[10px] text-cream/75">Empowering Youth. Shaping Future.</p>
               <p className="text-[10px] uppercase tracking-[0.14em] text-gold-400">ISEYC · Non-partisan</p>
             </div>
           </div>
@@ -33,7 +33,7 @@ export default function Footer() {
           <nav className="mt-2 flex flex-wrap gap-x-4 gap-y-2 text-[12px] font-medium" aria-label="ISEYC products">
             <span className="text-cream">Civic Mandate Nigeria</span>
             <a href={CIVIC_BRAIN_URL} target="_blank" rel="noopener noreferrer" className="text-gold-400 underline-offset-2 hover:underline">Civic Brain</a>
-            <a href={CIVIC_OBSERVATORY_URL} target="_blank" rel="noopener noreferrer" className="text-gold-400 underline-offset-2 hover:underline">Nigeria Development &amp; Evidence Observatory</a>
+            <a href={NDEO_URL} target="_blank" rel="noopener noreferrer" className="text-gold-400 underline-offset-2 hover:underline">NDEO</a>
           </nav>
         </div>
 
@@ -41,7 +41,7 @@ export default function Footer() {
           <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-gold-400">Institutional departments</p>
           <nav className="mt-2 flex flex-wrap gap-x-4 gap-y-2 text-[12px]" aria-label="ISEYC departments">
             {DEPARTMENTS.map(([label, id]) => <a key={id}
-              href={CIVIC_OBSERVATORY_URL + "/departments/" + id} target="_blank" rel="noopener noreferrer"
+              href={NDEO_URL + "/#/departments/" + id} target="_blank" rel="noopener noreferrer"
               className="text-cream/80 underline-offset-2 hover:text-gold-400 hover:underline">{label}</a>)}
           </nav>
         </div>
@@ -51,7 +51,7 @@ export default function Footer() {
           <Link href="/explore" className="text-gold-400 underline-offset-2 hover:underline">Explore</Link>
           <Link href="/#mandate-form" className="text-gold-400 underline-offset-2 hover:underline">Submit a demand</Link>
           <Link href="/methodology" className="text-gold-400 underline-offset-2 hover:underline">Civic Mandate methodology</Link>
-          <a href={CIVIC_OBSERVATORY_URL + "/methodology"} target="_blank" rel="noopener noreferrer" className="text-gold-400 underline-offset-2 hover:underline">NDEO evidence methodology</a>
+          <a href={NDEO_URL + "/#/evidence"} target="_blank" rel="noopener noreferrer" className="text-gold-400 underline-offset-2 hover:underline">NDEO evidence methodology</a>
           <Link href="/about" className="text-gold-400 underline-offset-2 hover:underline">Non-partisan charter</Link>
           <Link href="/report" className="text-gold-400 underline-offset-2 hover:underline">Report an observation</Link>
           <a href={ISEYC_WEB} target="_blank" rel="noopener noreferrer" className="text-gold-400 underline-offset-2 hover:underline">ISEYC website</a>
