@@ -41,7 +41,7 @@ export default function Footer() {
           <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-gold-400">Institutional departments</p>
           <nav className="mt-2 flex flex-wrap gap-x-4 gap-y-2 text-[12px]" aria-label="ISEYC departments">
             {DEPARTMENTS.map(([label, id]) => <a key={id}
-              href={NDEO_URL + "/#/departments/" + id} target="_blank" rel="noopener noreferrer"
+              href={NDEO_URL + "/departments/" + id} target="_blank" rel="noopener noreferrer"
               className="text-cream/80 underline-offset-2 hover:text-gold-400 hover:underline">{label}</a>)}
           </nav>
         </div>
