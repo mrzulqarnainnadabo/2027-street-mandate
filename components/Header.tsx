@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { ISEYC_SEAL_SRC, PRODUCT_NAME, CIVIC_BRAIN_URL, NDEO_URL } from "@/lib/brand";
+import { ISEYC_WORDMARK_SRC, PRODUCT_NAME, CIVIC_BRAIN_URL, NDEO_URL } from "@/lib/brand";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { useLang } from "@/components/LanguageProvider";
 
@@ -52,8 +52,8 @@ export default function Header() {
     <header className="sticky top-0 z-40 border-b border-forest-500/12 bg-cream/98 backdrop-blur-sm">
       <div className="mx-auto flex max-w-3xl items-center justify-between gap-3 px-4 py-3">
         <Link href="/" className="flex min-w-0 items-center gap-2.5" onClick={() => setOpen(false)}>
-          <img src={ISEYC_SEAL_SRC} alt="Official ISEYC seal" width={44} height={44}
-            className="h-11 w-11 shrink-0 rounded-full border border-forest-500/15 bg-white p-0.5 object-contain" />
+          <img src={ISEYC_WORDMARK_SRC} alt="Initiative for Sustainable Evolution for Youth and Community — official ISEYC wordmark" width={184} height={38}
+            className="h-[38px] w-[184px] max-w-[42vw] shrink-0 object-contain" />
           <div className="min-w-0 text-left">
             <div className="truncate font-display text-[13px] font-bold leading-tight text-forest-800 sm:text-sm">{PRODUCT_NAME}</div>
             <div className="hidden truncate text-[10px] text-forest-500 sm:block">{t("header.tagline")}</div>
@@ -114,7 +114,7 @@ export default function Header() {
           <span className="mx-1 hidden h-5 shrink-0 border-l border-forest-500/15 sm:block" />
           {DEPARTMENTS.map(([label, id]) => (
             <a key={id} className="hidden shrink-0 rounded px-2 py-1.5 text-forest-600 hover:bg-forest-50 sm:inline-flex"
-              href={NDEO_URL + "/#/departments/" + id} target="_blank" rel="noopener noreferrer">{label}</a>
+              href={NDEO_URL + "/departments/" + id} target="_blank" rel="noopener noreferrer">{label}</a>
           ))}
         </div>
       </nav>
