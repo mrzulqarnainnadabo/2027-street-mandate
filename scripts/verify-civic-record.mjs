@@ -69,11 +69,12 @@ assert.match(weekOf, /export function weekOfLabel/);
 assert.match(weekOf, /mondayOffset/);
 
 const briefPage = read("app/brief/page.tsx");
+const briefClient = read("app/brief/BriefClient.tsx");
 assert.match(briefPage, /from "@\/lib\/week-of"/);
 assert.match(briefPage, /State Civic Brief/);
-assert.match(briefPage, /Weekly field instrument/);
-assert.match(briefPage, /This is not a poll and not a ranking/);
-assert.match(briefPage, /not a scoreboard/i);
+assert.match(briefClient, /Weekly field instrument/);
+assert.match(briefClient, /This is not a poll and not a ranking/);
+assert.match(briefClient, /not a scoreboard/i);
 assert.match(briefPage, /not a system failure/i);
 assert.match(briefPage, /Not an election poll or endorsement/i);
 assert.match(briefPage, /LGA|lga/);
