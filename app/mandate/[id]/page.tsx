@@ -28,11 +28,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!m) {
     return { title: `Mandate not found | ${PRODUCT_NAME}` };
   }
-  const title = `Civic mandate · ${m.state}${m.duty ? ` · ${m.duty}` : ""}`;
-  const description = m.sentence.slice(0, 160);
+  const dateLabel = m.created && Number.isFinite(Date.parse(m.created))
+    ? new Date(m.created).toISOString().slice(0, 10)
+    : "";
+  const location = [m.lga, m.state].filter(Boolean).join(", ");
+  const context = [location, m.duty, dateLabel].filter(Boolean).join(" · ");
+  const title = `${m.duty || "Public service"} demand in ${location || "Nigeria"}${dateLabel ? ` · ${dateLabel}` : ""} | Civic Mandate Nigeria`;
+  const description = `${m.sentence} Published public record for ${context || "Nigeria"}; not a poll or endorsement.`.slice(0, 160);
   return {
-    title: `${title} | ISEYC`,
+    title,
     description,
+    alternates: { canonical: `/mandate/${encodeURIComponent(m.id)}` },
     openGraph: { title, description, siteName: PRODUCT_NAME },
   };
 }
@@ -98,7 +104,7 @@ export default async function MandateDetailPage({ params }: Props) {
         <p className="mt-1 text-xs font-semibold text-forest-600">{PUBLISHED_DEMAND_LABEL}</p>
 
         <article className="mt-4 border border-forest-500/12 bg-white px-5 py-5">
-          <p className="text-lg leading-relaxed text-forest-900">“{m.sentence}”</p>
+          <h1 className="text-lg leading-relaxed text-forest-900">“{m.sentence}”</h1>
 
           <dl className="mt-5 grid gap-2 text-xs text-forest-600">
             {where ? (
