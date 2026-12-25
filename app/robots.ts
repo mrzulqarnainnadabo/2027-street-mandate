@@ -8,7 +8,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: [
       {
         userAgent: ["Googlebot", "OAI-SearchBot", "Claude-SearchBot", "PerplexityBot"],
-        allow: ["/", "/map", "/brief", "/about", "/mandate/", "/blueprints"],
+        allow: ["/", "/map", "/brief", "/about", "/mandate/", "/blueprints", "/explore", "/intelligence", "/learn", "/methodology", "/profiles", "/states"],
         disallow: ["/api/", "/operators", "/operators/"],
       },
       {
