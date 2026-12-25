@@ -34,6 +34,8 @@ assert.match(intelligenceLayout, /Civic Intelligence \| Civic Mandate Nigeria/);
 
 assert.match(mandatePage, /<h1/);
 assert.ok(mandatePage.includes("{m.sentence}"), "mandate heading uses the published demand text");
+assert.ok(mandatePage.includes("m.created") && mandatePage.includes("m.lga"), "mandate metadata uses public date and geography to distinguish records");
+assert.match(mandatePage, /alternates:\s*\{\s*canonical:/);
 assert.match(sitemap, /getPublishedPulse/);
 assert.match(sitemap, /publishedMandateUrls/);
 
