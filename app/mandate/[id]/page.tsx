@@ -98,7 +98,7 @@ export default async function MandateDetailPage({ params }: Props) {
         <p className="mt-1 text-xs font-semibold text-forest-600">{PUBLISHED_DEMAND_LABEL}</p>
 
         <article className="mt-4 border border-forest-500/12 bg-white px-5 py-5">
-          <p className="text-lg leading-relaxed text-forest-900">“{m.sentence}”</p>
+          <h1 className="text-lg leading-relaxed text-forest-900">“{m.sentence}”</h1>
 
           <dl className="mt-5 grid gap-2 text-xs text-forest-600">
             {where ? (
