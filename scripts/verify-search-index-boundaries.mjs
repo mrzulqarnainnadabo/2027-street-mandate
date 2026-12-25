@@ -32,4 +32,9 @@ for (const layout of [submitLayout, reportLayout, trackedLayout]) {
 }
 assert.match(intelligenceLayout, /Civic Intelligence \| Civic Mandate Nigeria/);
 
+assert.match(mandatePage, /<h1/);
+assert.match(mandatePage, /m\\.sentence/);
+assert.match(sitemap, /getPublishedPulse/);
+assert.match(sitemap, /publishedMandateUrls/);
+
 console.log("Public sitemap, canonical brief filters, route metadata and noindex boundaries passed.");
