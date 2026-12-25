@@ -75,8 +75,8 @@ assert.match(briefPage, /State Civic Brief/);
 assert.match(briefClient, /Weekly field instrument/);
 assert.match(briefClient, /This is not a poll and not a ranking/);
 assert.match(briefClient, /not a scoreboard/i);
-assert.match(briefPage, /not a system failure/i);
-assert.match(briefPage, /Not an election poll or endorsement/i);
+assert.match(briefClient, /not a system failure/i);
+assert.match(briefClient, /Not an election poll or endorsement/i);
 assert.match(briefPage, /LGA|lga/);
 assert.doesNotMatch(briefPage, /\b(we endorse|endorses|vote for [A-Z]|ranking of candidates|poll results)\b/i);
 
