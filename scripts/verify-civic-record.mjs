@@ -70,15 +70,15 @@ assert.match(weekOf, /mondayOffset/);
 
 const briefPage = read("app/brief/page.tsx");
 const briefClient = read("app/brief/BriefClient.tsx");
-assert.match(briefPage, /from "@\/lib\/week-of"/);
+assert.match(briefClient, /from "@\\/lib\\/week-of"/);
 assert.match(briefPage, /State Civic Brief/);
 assert.match(briefClient, /Weekly field instrument/);
 assert.match(briefClient, /This is not a poll and not a ranking/);
 assert.match(briefClient, /not a scoreboard/i);
 assert.match(briefClient, /not a system failure/i);
 assert.match(briefClient, /Not an election poll or endorsement/i);
-assert.match(briefPage, /LGA|lga/);
-assert.doesNotMatch(briefPage, /\b(we endorse|endorses|vote for [A-Z]|ranking of candidates|poll results)\b/i);
+assert.match(briefClient, /LGA|lga/i);
+assert.doesNotMatch(briefPage + briefClient, /\b(we endorse|endorses|vote for [A-Z]|ranking of candidates|poll results)\b/i);
 
 console.log("Weekly Civic Brief framing checks: PASS");
 
