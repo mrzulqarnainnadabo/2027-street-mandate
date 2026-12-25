@@ -2,11 +2,12 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 
 const read = (path) => readFile(new URL("../" + path, import.meta.url), "utf8");
-const [robots, sitemap, brief, briefClient, submitLayout, reportLayout, trackedLayout, intelligenceLayout] = await Promise.all([
+const [robots, sitemap, brief, briefClient, mandatePage, submitLayout, reportLayout, trackedLayout, intelligenceLayout] = await Promise.all([
   read("app/robots.ts"),
   read("app/sitemap.ts"),
   read("app/brief/page.tsx"),
   read("app/brief/BriefClient.tsx"),
+  read("app/mandate/[id]/page.tsx"),
   read("app/blueprints/submit/layout.tsx"),
   read("app/report/layout.tsx"),
   read("app/tracked/layout.tsx"),
