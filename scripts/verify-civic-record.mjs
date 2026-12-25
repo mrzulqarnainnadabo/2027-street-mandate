@@ -70,7 +70,7 @@ assert.match(weekOf, /mondayOffset/);
 
 const briefPage = read("app/brief/page.tsx");
 const briefClient = read("app/brief/BriefClient.tsx");
-assert.match(briefClient, /from "@\\/lib\\/week-of"/);
+assert.match(briefClient, /from "@\/lib\/week-of"/);
 assert.match(briefPage, /State Civic Brief/);
 assert.match(briefClient, /Weekly field instrument/);
 assert.match(briefClient, /This is not a poll and not a ranking/);
