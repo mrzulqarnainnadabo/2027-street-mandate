@@ -33,7 +33,7 @@ for (const layout of [submitLayout, reportLayout, trackedLayout]) {
 assert.match(intelligenceLayout, /Civic Intelligence \| Civic Mandate Nigeria/);
 
 assert.match(mandatePage, /<h1/);
-assert.match(mandatePage, /m\\.sentence/);
+assert.ok(mandatePage.includes("{m.sentence}"), "mandate heading uses the published demand text");
 assert.match(sitemap, /getPublishedPulse/);
 assert.match(sitemap, /publishedMandateUrls/);
 
